@@ -17,26 +17,40 @@ export const NAV = [
   { label: "Contact Us", to: "/contact" },
 ] as const;
 
-const wp = "https://mmsportsfoundation.org/wp-content/uploads";
+import aboutAsset from "@/assets/WhatsApp-Image-2025-03-02-at-21.46.45_f6ec8393-2-1024x721.jpg.asset.json";
+import appreciationAsset from "@/assets/WhatsApp-Image-2025-06-28-at-20.30.14_f4bd2ea1.jpg.asset.json";
+import caaAsset from "@/assets/CAA.jpg.asset.json";
+import equipmentAsset from "@/assets/Facilitated-Funded-Athletics-Equipments2-e1767731055301.jpg.asset.json";
+import galaAsset from "@/assets/mmsf-01.jpg.asset.json";
+import heroMainAsset from "@/assets/mmsf-e1774106684947.jpeg.asset.json";
+import ijebuAsset from "@/assets/ijb-e1768000734966-1024x639.jpg.asset.json";
+import logoTileAsset from "@/assets/cropped-MMSport-Foundation-logo-11.jpg.asset.json";
+import newsAsset from "@/assets/IMG-20251214-WA0000.webp.asset.json";
+import teamAsset from "@/assets/WhatsApp-Image-2025-03-02-at-21.46.45_b07d6be2-e1768000931329.jpg.asset.json";
+import trackAsset from "@/assets/WhatsApp-Image-2025-03-02-at-21.46.45_556777b9-e1768000835301-1024x633.jpg.asset.json";
+import trusteeMaleAsset from "@/assets/men-e1767895494786.jpg.asset.json";
+import trusteePlaceholderAsset from "@/assets/img-1.jpg.asset.json";
+import warmupAsset from "@/assets/AOC-Athletics-Club-warm-up-session-1.jpg.asset.json";
 
 export const IMAGES = {
   hero: [
-    `${wp}/2026/01/mmsf-e1774106684947.jpeg`,
-    `${wp}/2026/01/AOC-Athletics-Club-warm-up-session-1.jpg`,
-    `${wp}/2026/01/ijb-e1768000734966-1024x639.jpg`,
-    `${wp}/2026/01/WhatsApp-Image-2025-03-02-at-21.46.45_556777b9-e1768000835301-1024x633.jpg`,
+    heroMainAsset.url,
+    warmupAsset.url,
+    ijebuAsset.url,
+    trackAsset.url,
   ],
-  about: `${wp}/2026/01/WhatsApp-Image-2025-03-02-at-21.46.45_f6ec8393-2-1024x721.jpg`,
-  equipment: `${wp}/2026/01/Facilitated-Funded-Athletics-Equipments2-e1767731055301.jpg`,
-  warmup: `${wp}/2026/01/AOC-Athletics-Club-warm-up-session-1.jpg`,
-  ijebu: `${wp}/2026/01/ijb-e1768000734966-1024x639.jpg`,
-  team: `${wp}/2026/01/WhatsApp-Image-2025-03-02-at-21.46.45_b07d6be2-e1768000931329.jpg`,
-  gala: `${wp}/2026/04/mmsf-01.jpg`,
-  caa: `${wp}/2025/06/CAA.jpg`,
-  news: `${wp}/2026/03/IMG-20251214-WA0000.webp`,
-  logoTile: `${wp}/2026/01/cropped-MMSport-Foundation-logo-11.jpg`,
-  trusteePlaceholder: `${wp}/2026/01/img-1.jpg`,
-  trusteeMale: `${wp}/2026/01/men-e1767895494786.jpg`,
+  about: aboutAsset.url,
+  equipment: equipmentAsset.url,
+  warmup: warmupAsset.url,
+  ijebu: ijebuAsset.url,
+  team: teamAsset.url,
+  gala: galaAsset.url,
+  caa: caaAsset.url,
+  news: newsAsset.url,
+  logoTile: logoTileAsset.url,
+  trusteePlaceholder: trusteePlaceholderAsset.url,
+  trusteeMale: trusteeMaleAsset.url,
+  appreciation: appreciationAsset.url,
 };
 
 export const FOCUS = [
@@ -201,7 +215,7 @@ export const EVENTS = [
   {
     title: "Letter of Appreciation and Notification of Illustrious Alumnus",
     date: "12 June 2025",
-    image: `${wp}/2026/01/WhatsApp-Image-2025-06-28-at-20.30.14_f4bd2ea1.jpg`,
+    image: IMAGES.appreciation,
     href: "https://mmsportsfoundation.org/2025/06/12/letter-of-appreciation-and-notification-of-illustrious-alumnus-2/",
     tag: "Recognition",
   },
