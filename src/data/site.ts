@@ -215,7 +215,7 @@ export const EVENTS = [
   {
     title: "Letter of Appreciation and Notification of Illustrious Alumnus",
     date: "12 June 2025",
-    image: `${wp}/2026/01/WhatsApp-Image-2025-06-28-at-20.30.14_f4bd2ea1.jpg`,
+    image: IMAGES.appreciation,
     href: "https://mmsportsfoundation.org/2025/06/12/letter-of-appreciation-and-notification-of-illustrious-alumnus-2/",
     tag: "Recognition",
   },
