@@ -26,7 +26,8 @@ export const Route = createFileRoute("/events")({
 });
 
 function Events() {
-  const [featured, ...rest] = EVENTS;
+  const featured = EVENTS[0]!;
+  const rest = EVENTS.slice(1);
 
   return (
     <>

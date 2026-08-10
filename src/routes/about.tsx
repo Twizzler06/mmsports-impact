@@ -193,7 +193,7 @@ function About() {
           </Reveal>
           <div className="mt-12 grid gap-4 lg:grid-cols-2">
             {GOALS.map((g, i) => {
-              const Icon = goalIcons[i % goalIcons.length];
+              const Icon = goalIcons[i % goalIcons.length]!;
               return (
                 <Reveal key={g.title} delay={i * 60}>
                   <div className="flex gap-5 rounded-2xl border border-border bg-card p-6 transition-colors hover:border-secondary">

@@ -136,7 +136,7 @@ function Home() {
 
         <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {FOCUS.map((item, i) => {
-            const Icon = focusIcons[i % focusIcons.length];
+            const Icon = focusIcons[i % focusIcons.length]!;
             return (
               <Reveal key={item.title} delay={i * 70}>
                 <article className="surface-card group h-full p-8 transition-transform duration-300 hover:-translate-y-1.5">
@@ -217,7 +217,7 @@ function Home() {
 
           <div className="space-y-4">
             {GOALS.map((g, i) => {
-              const Icon = goalIcons[i % goalIcons.length];
+              const Icon = goalIcons[i % goalIcons.length]!;
               return (
                 <Reveal key={g.title} delay={i * 60}>
                   <div className="flex gap-5 rounded-2xl border border-border bg-card p-6 transition-colors hover:border-secondary">
