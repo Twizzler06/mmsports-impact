@@ -3,6 +3,7 @@ import { Menu, X, Heart } from "lucide-react";
 import { useEffect, useState } from "react";
 
 import logo from "@/assets/logo.png";
+import { ThemeToggle } from "@/components/site/ThemeToggle";
 import { NAV } from "@/data/site";
 
 export function Header() {
