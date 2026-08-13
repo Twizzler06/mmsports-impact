@@ -1,5 +1,13 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Check, Copy, Globe2, Landmark, HeartHandshake } from "lucide-react";
+
+import {
+  Dialog,
+  DialogContent,
+  DialogDescription,
+  DialogHeader,
+  DialogTitle,
+} from "@/components/ui/dialog";
 import { useState } from "react";
 import { toast } from "sonner";
 
@@ -28,9 +36,27 @@ export const Route = createFileRoute("/donation")({
   component: Donation,
 });
 
+const INTL_ACCOUNTS = [
+  { currency: "Dollar", symbol: "$", flag: "\u{1F1FA}\u{1F1F8}", number: "5075813012" },
+  { currency: "Pounds", symbol: "\u00A3", flag: "\u{1F1EC}\u{1F1E7}", number: "5061749048" },
+  { currency: "Euro", symbol: "\u20AC", flag: "\u{1F1EA}\u{1F1FA}", number: "5081466022" },
+];
+
 function Donation() {
   const [copied, setCopied] = useState(false);
   const [form, setForm] = useState({ name: "", email: "", phone: "" });
+  const [showAccounts, setShowAccounts] = useState(false);
+  const [copiedAcc, setCopiedAcc] = useState<string | null>(null);
+
+  const copyIntl = async (num: string) => {
+    try {
+      await navigator.clipboard.writeText(num);
+      setCopiedAcc(num);
+      setTimeout(() => setCopiedAcc(null), 2000);
+    } catch {
+      toast.error("Could not copy — please copy the number manually.");
+    }
+  };
 
   const copyAccount = async () => {
     try {
@@ -142,7 +168,7 @@ function Donation() {
                 className="mt-8 space-y-4"
                 onSubmit={(e) => {
                   e.preventDefault();
-                  toast.success("Thank you! Our team will reach out with the details.");
+                  setShowAccounts(true);
                   setForm({ name: "", email: "", phone: "" });
                 }}
               >
@@ -196,6 +222,59 @@ function Donation() {
           ))}
         </div>
       </section>
+
+      <Dialog open={showAccounts} onOpenChange={setShowAccounts}>
+        <DialogContent className="max-w-lg">
+          <DialogHeader>
+            <DialogTitle className="text-2xl font-extrabold">
+              Thank you for your support
+            </DialogTitle>
+            <DialogDescription className="leading-relaxed">
+              We have received your details and our team will be in touch. For
+              international transfers, you can give right away using any of the
+              domiciliary accounts below — all held with {CONTACT.bank} in the name of{" "}
+              <span className="font-semibold text-foreground">{CONTACT.accountName}</span>.
+              Please select the account matching your currency.
+            </DialogDescription>
+          </DialogHeader>
+
+          <ul className="mt-2 space-y-3">
+            {INTL_ACCOUNTS.map((a) => (
+              <li
+                key={a.number}
+                className="flex items-center gap-4 rounded-2xl border border-border bg-surface p-4"
+              >
+                <span className="text-3xl leading-none" aria-hidden="true">
+                  {a.flag}
+                </span>
+                <div className="min-w-0 flex-1">
+                  <p className="text-xs font-bold tracking-widest text-muted-foreground uppercase">
+                    {a.symbol} {a.currency}
+                  </p>
+                  <p className="font-num text-xl font-semibold tracking-wider">{a.number}</p>
+                </div>
+                <button
+                  type="button"
+                  onClick={() => copyIntl(a.number)}
+                  className="inline-flex shrink-0 items-center gap-2 rounded-full bg-primary px-4 py-2 text-xs font-bold text-primary-foreground transition-transform hover:scale-105"
+                >
+                  {copiedAcc === a.number ? (
+                    <Check className="h-4 w-4" />
+                  ) : (
+                    <Copy className="h-4 w-4" />
+                  )}
+                  {copiedAcc === a.number ? "Copied" : "Copy"}
+                </button>
+              </li>
+            ))}
+          </ul>
+
+          <p className="mt-2 text-xs leading-relaxed text-muted-foreground">
+            Kindly send your transfer receipt to {CONTACT.email} so we can acknowledge your
+            gift.
+          </p>
+        </DialogContent>
+      </Dialog>
     </>
   );
 }
