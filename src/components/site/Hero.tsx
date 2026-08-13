@@ -20,7 +20,7 @@ export function Hero() {
       </div>
 
       <div
-        className="absolute inset-0 bg-gradient-to-r from-[oklch(0.3131_0.0557_168.7/0.94)] via-[oklch(0.3131_0.0557_168.7/0.75)] to-[oklch(0.3131_0.0557_168.7/0.35)]"
+        className="absolute inset-0 bg-linear-to-r from-[oklch(0.3131_0.0557_168.7/0.94)] via-[oklch(0.3131_0.0557_168.7/0.75)] to-[oklch(0.3131_0.0557_168.7/0.35)]"
         aria-hidden="true"
       />
 
@@ -38,7 +38,6 @@ export function Hero() {
             className="animate-rise mt-6 text-4xl leading-[1.05] font-extrabold text-primary-foreground sm:text-6xl lg:text-7xl"
             style={{ animationDelay: "180ms" }}
           >
-            MMSports Foundation
             <span className="mt-2 block text-secondary">Goals begin on the track.</span>
           </h1>
 
@@ -46,10 +45,9 @@ export function Hero() {
             className="animate-rise mt-6 max-w-2xl text-base leading-relaxed text-primary-foreground/85 sm:text-lg"
             style={{ animationDelay: "280ms" }}
           >
-            We support young people through sporting skills, leadership skills,
-            empowerment &amp; personal development, and health &amp; wellbeing —
-            using athletics as a low-cost, accessible entry point for students in
-            rural and underserved communities.
+            We support young people through sporting skills, leadership skills, empowerment &amp;
+            personal development, and health &amp; wellbeing — using athletics as a low-cost,
+            accessible entry point for students in rural and underserved communities.
           </p>
 
           <div

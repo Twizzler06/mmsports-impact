@@ -1,7 +1,7 @@
 import { Link } from "@tanstack/react-router";
 import { Mail, MapPin, Phone, ArrowUpRight } from "lucide-react";
 
-import logo from "@/assets/mmsf-logo.png.asset.json";
+import logo from "@/assets/logo.png";
 import { CONTACT, NAV } from "@/data/site";
 
 export function Footer() {
@@ -11,7 +11,7 @@ export function Footer() {
         <div className="grid gap-12 lg:grid-cols-[1.4fr_1fr_1fr_1.2fr]">
           <div className="min-w-0">
             <div className="inline-flex rounded-2xl bg-background/95 p-3">
-              <img src={logo.url} alt="MMSports Foundation" className="h-10 w-auto" />
+              <img src={logo} alt="MMSports Foundation" className="h-10 w-auto" />
             </div>
             <p className="mt-5 max-w-sm text-sm leading-relaxed text-primary-foreground/75">
               Morayo Morenike Sports Foundation promotes athletics in village

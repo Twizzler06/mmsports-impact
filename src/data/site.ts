@@ -1,6 +1,5 @@
 export const CONTACT = {
-  address:
-    "30 Folarin Street, Oke-Ata Housing Estate, Ita-Oshin, Abeokuta, Ogun State, Nigeria",
+  address: "30 Folarin Street, Oke-Ata Housing Estate, Ita-Oshin, Abeokuta, Ogun State, Nigeria",
   email: "Info@mmsportsfoundation.org",
   whatsapp: "+2348135616056",
   bank: "Zenith Bank",
@@ -17,40 +16,35 @@ export const NAV = [
   { label: "Contact Us", to: "/contact" },
 ] as const;
 
-import aboutAsset from "@/assets/WhatsApp-Image-2025-03-02-at-21.46.45_f6ec8393-2-1024x721.jpg.asset.json";
-import appreciationAsset from "@/assets/WhatsApp-Image-2025-06-28-at-20.30.14_f4bd2ea1.jpg.asset.json";
-import caaAsset from "@/assets/CAA.jpg.asset.json";
-import equipmentAsset from "@/assets/Facilitated-Funded-Athletics-Equipments2-e1767731055301.jpg.asset.json";
-import galaAsset from "@/assets/mmsf-01.jpg.asset.json";
-import heroMainAsset from "@/assets/mmsf-e1774106684947.jpeg.asset.json";
-import ijebuAsset from "@/assets/ijb-e1768000734966-1024x639.jpg.asset.json";
-import logoTileAsset from "@/assets/cropped-MMSport-Foundation-logo-11.jpg.asset.json";
-import newsAsset from "@/assets/IMG-20251214-WA0000.webp.asset.json";
-import teamAsset from "@/assets/WhatsApp-Image-2025-03-02-at-21.46.45_b07d6be2-e1768000931329.jpg.asset.json";
-import trackAsset from "@/assets/WhatsApp-Image-2025-03-02-at-21.46.45_556777b9-e1768000835301-1024x633.jpg.asset.json";
-import trusteeMaleAsset from "@/assets/men-e1767895494786.jpg.asset.json";
-import trusteePlaceholderAsset from "@/assets/img-1.jpg.asset.json";
-import warmupAsset from "@/assets/AOC-Athletics-Club-warm-up-session-1.jpg.asset.json";
+import aboutAsset from "@/assets/WhatsApp-Image-2025-03-02-at-21.46.45_f6ec8393-2-1024x721.jpg";
+import appreciationAsset from "@/assets/WhatsApp-Image-2025-06-28-at-20.30.14_f4bd2ea1.jpg";
+import caaAsset from "@/assets/CAA.jpg";
+import equipmentAsset from "@/assets/Facilitated-Funded-Athletics-Equipments2-e1767731055301.jpg";
+import galaAsset from "@/assets/mmsf-01.jpg";
+import heroMainAsset from "@/assets/ijb-e1768000734966-1024x639.jpg";
+import ijebuAsset from "@/assets/ijb-e1768000734966-1024x639.jpg";
+import logoTileAsset from "@/assets/cropped-MMSport-Foundation-logo-11.jpg";
+import newsAsset from "@/assets/IMG-20251214-WA0000.webp";
+import teamAsset from "@/assets/WhatsApp-Image-2025-03-02-at-21.46.45_b07d6be2-e1768000931329.jpg";
+import trackAsset from "@/assets/mmsf-e1774106684947.jpeg";
+import trusteeMaleAsset from "@/assets/IMG-20251214-WA0000.webp";
+import trusteePlaceholderAsset from "@/assets/mmsf-e1774106684947.jpeg";
+import warmupAsset from "@/assets/AOC-Athletics-Club-warm-up-session-1.jpg";
 
 export const IMAGES = {
-  hero: [
-    heroMainAsset.url,
-    warmupAsset.url,
-    ijebuAsset.url,
-    trackAsset.url,
-  ],
-  about: aboutAsset.url,
-  equipment: equipmentAsset.url,
-  warmup: warmupAsset.url,
-  ijebu: ijebuAsset.url,
-  team: teamAsset.url,
-  gala: galaAsset.url,
-  caa: caaAsset.url,
-  news: newsAsset.url,
-  logoTile: logoTileAsset.url,
-  trusteePlaceholder: trusteePlaceholderAsset.url,
-  trusteeMale: trusteeMaleAsset.url,
-  appreciation: appreciationAsset.url,
+  hero: [heroMainAsset, warmupAsset, ijebuAsset, trackAsset],
+  about: aboutAsset,
+  equipment: equipmentAsset,
+  warmup: warmupAsset,
+  ijebu: ijebuAsset,
+  team: teamAsset,
+  gala: galaAsset,
+  caa: caaAsset,
+  news: newsAsset,
+  logoTile: logoTileAsset,
+  trusteePlaceholder: trusteePlaceholderAsset,
+  trusteeMale: trusteeMaleAsset,
+  appreciation: appreciationAsset,
 };
 
 export const FOCUS = [

@@ -241,42 +241,6 @@ function Home() {
         </div>
       </section>
 
-      {/* Vision / Mission */}
-      <section className="mx-auto max-w-7xl px-4 pb-24 sm:px-6 lg:px-8">
-        <div className="grid gap-6 lg:grid-cols-2">
-          <Reveal>
-            <div className="brand-gradient h-full rounded-3xl p-10 text-primary-foreground">
-              <Quote className="h-8 w-8 text-secondary" />
-              <h3 className="mt-6 text-2xl font-extrabold">Our Vision</h3>
-              <p className="mt-4 leading-relaxed text-primary-foreground/85">
-                Our Vision is to promote and empower secondary school students by
-                providing a simple platform for them to develop and maintain personal
-                lifelong health and fitness, for optimum wellbeing in life, achievable
-                through Athletics which fosters a culture of teamwork, resilience,
-                excellence, in a controlled supportive and inclusive environment.
-              </p>
-            </div>
-          </Reveal>
-          <Reveal delay={100}>
-            <div className="surface-card h-full p-10">
-              <Target className="h-8 w-8 text-primary" />
-              <h3 className="mt-6 text-2xl font-extrabold">Our Mission</h3>
-              <p className="mt-4 leading-relaxed text-muted-foreground">
-                Our Mission is to support young people in the following ways:
-              </p>
-              <ul className="mt-5 space-y-3">
-                {MISSION_PILLARS.map((p) => (
-                  <li key={p} className="flex items-center gap-3 text-sm font-semibold">
-                    <span className="h-2 w-2 rounded-full bg-secondary" />
-                    {p}
-                  </li>
-                ))}
-              </ul>
-            </div>
-          </Reveal>
-        </div>
-      </section>
-
       {/* Latest events */}
       <section className="bg-surface py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">

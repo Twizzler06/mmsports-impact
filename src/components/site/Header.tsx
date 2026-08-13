@@ -2,7 +2,7 @@ import { Link, useRouterState } from "@tanstack/react-router";
 import { Menu, X, Heart } from "lucide-react";
 import { useEffect, useState } from "react";
 
-import logo from "@/assets/mmsf-logo.png.asset.json";
+import logo from "@/assets/logo.png";
 import { NAV } from "@/data/site";
 
 export function Header() {
@@ -30,7 +30,7 @@ export function Header() {
       <div className="mx-auto grid max-w-7xl grid-cols-[minmax(0,1fr)_auto] items-center gap-4 px-4 py-3 sm:px-6 lg:px-8">
         <Link to="/" className="flex min-w-0 items-center gap-3">
           <img
-            src={logo.url}
+            src={logo}
             alt="MMSports Foundation logo"
             className="h-9 w-auto shrink-0 sm:h-11"
           />
