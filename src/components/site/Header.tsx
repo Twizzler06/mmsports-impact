@@ -58,6 +58,8 @@ export function Header() {
             })}
           </nav>
 
+          <ThemeToggle />
+
           <Link
             to="/donation"
             className="brand-gradient hidden items-center gap-2 rounded-full px-5 py-2.5 text-sm font-bold text-primary-foreground shadow-soft transition-transform hover:scale-[1.04] sm:inline-flex"
