@@ -15,6 +15,7 @@ import {
 } from "lucide-react";
 
 import { Hero } from "@/components/site/Hero";
+import { Partners } from "@/components/site/Partners";
 import { Reveal } from "@/components/site/Reveal";
 import { FOCUS, GOALS, IMAGES, MISSION_PILLARS, PROGRAMS, EVENTS } from "@/data/site";
 
@@ -122,6 +123,8 @@ function Home() {
           )}
         </div>
       </section>
+
+      <Partners />
 
       {/* Focus */}
       <section className="mx-auto max-w-7xl px-4 py-24 sm:px-6 lg:px-8">
