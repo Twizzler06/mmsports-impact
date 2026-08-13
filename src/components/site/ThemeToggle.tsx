@@ -1,12 +1,18 @@
 import { Moon, Sun } from "lucide-react";
 import { useEffect, useState } from "react";
 
+/** Dark between 19:00 and 06:00 local time, light otherwise. */
+function timeBasedTheme(): "dark" | "light" {
+  const h = new Date().getHours();
+  return h >= 19 || h < 6 ? "dark" : "light";
+}
+
 export function ThemeToggle() {
-  const [theme, setTheme] = useState<"dark" | "light">("dark");
+  const [theme, setTheme] = useState<"dark" | "light">("light");
 
   useEffect(() => {
     const stored = localStorage.getItem("mmsf-theme");
-    const initial = stored === "light" ? "light" : "dark";
+    const initial = stored === "dark" || stored === "light" ? stored : timeBasedTheme();
     setTheme(initial);
     document.documentElement.classList.toggle("dark", initial === "dark");
   }, []);
