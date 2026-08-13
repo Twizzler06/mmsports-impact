@@ -54,7 +54,7 @@ export function Partners() {
               href={p.website}
               target="_blank"
               rel="noreferrer noopener"
-              className="group/card relative flex h-30 w-50 shrink-0 items-center justify-center overflow-hidden rounded-3xl border border-border/60 bg-card/40 px-8 backdrop-blur-xl transition-all duration-500 hover:-translate-y-1.5 hover:border-secondary/60 hover:bg-card hover:shadow-lift"
+              className="group/card relative flex h-28 w-50 shrink-0 items-center justify-center overflow-hidden rounded-3xl border border-border/60 bg-card/40 px-8 backdrop-blur-xl transition-all duration-500 hover:-translate-y-1.5 hover:border-secondary/60 hover:bg-card hover:shadow-lift"
             >
               <span
                 className="pointer-events-none absolute inset-0 bg-linear-to-br from-secondary/15 to-transparent opacity-0 transition-opacity duration-500 group-hover/card:opacity-100"
@@ -64,7 +64,7 @@ export function Partners() {
                 src={p.logo}
                 alt={`${p.name}`}
                 loading="lazy"
-                className="relative max-h-14 w-auto scale-95 opacity-55 blur-[2px] grayscale transition-all duration-500 group-hover/card:scale-100 group-hover/card:opacity-100 group-hover/card:blur-0 group-hover/card:grayscale-0"
+                className="relative max-h-14 w-auto scale-95 opacity-50 blur-[px] hover:blur-none grayscale transition-all duration-500 group-hover/card:scale-100 group-hover/card:opacity-100 group-hover/card:blur-0 group-hover/card:grayscale-0"
               />
               <span className="absolute bottom-3 text-[11px] font-bold tracking-widest text-muted-foreground uppercase opacity-0 transition-opacity duration-500 group-hover/card:opacity-100">
                 {p.name}
