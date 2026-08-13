@@ -37,9 +37,9 @@ export const Route = createFileRoute("/donation")({
 });
 
 const INTL_ACCOUNTS = [
-  { currency: "Dollar", symbol: "$", flag: "\u{1F1FA}\u{1F1F8}", number: "5075813012" },
-  { currency: "Pounds", symbol: "\u00A3", flag: "\u{1F1EC}\u{1F1E7}", number: "5061749048" },
-  { currency: "Euro", symbol: "\u20AC", flag: "\u{1F1EA}\u{1F1FA}", number: "5081466022" },
+  { currency: "Dollar", symbol: "$", flag: "https://flagcdn.com/w80/us.png", country: "United States", number: "5075813012" },
+  { currency: "Pounds", symbol: "\u00A3", flag: "https://flagcdn.com/w80/gb.png", country: "United Kingdom", number: "5061749048" },
+  { currency: "Euro", symbol: "\u20AC", flag: "https://flagcdn.com/w80/eu.png", country: "European Union", number: "5081466022" },
 ];
 
 function Donation() {
@@ -244,9 +244,11 @@ function Donation() {
                 key={a.number}
                 className="flex items-center gap-4 rounded-2xl border border-border bg-surface p-4"
               >
-                <span className="text-3xl leading-none" aria-hidden="true">
-                  {a.flag}
-                </span>
+                <img
+                  src={a.flag}
+                  alt={`${a.country} flag`}
+                  className="h-8 w-11 shrink-0 rounded-md object-cover shadow-soft"
+                />
                 <div className="min-w-0 flex-1">
                   <p className="text-xs font-bold tracking-widest text-muted-foreground uppercase">
                     {a.symbol} {a.currency}
