@@ -31,7 +31,7 @@ function Events() {
 
   return (
     <>
-      <section className="relative overflow-hidden bg-primary-deep py-28">
+      <section className="relative overflow-hidden deep-panel py-28">
         <img
           src={IMAGES.caa}
           alt=""

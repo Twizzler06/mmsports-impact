@@ -133,12 +133,24 @@
 }
 
 @utility brand-gradient {
+  --primary-foreground: oklch(0.985 0.006 153.8);
+  --secondary: oklch(0.7072 0.1488 143.8);
+  --secondary-foreground: oklch(0.24 0.04 168);
+  --border: oklch(1 0 0 / 20%);
   background: linear-gradient(
     135deg,
     var(--color-primary-deep) 0%,
     var(--color-primary) 55%,
     color-mix(in oklab, var(--color-secondary) 70%, var(--color-primary)) 100%
   );
+}
+
+@utility deep-panel {
+  --primary-foreground: oklch(0.985 0.006 153.8);
+  --secondary: oklch(0.7072 0.1488 143.8);
+  --secondary-foreground: oklch(0.24 0.04 168);
+  --border: oklch(1 0 0 / 20%);
+  background-color: var(--color-primary-deep);
 }
 
 @utility hero-frame {

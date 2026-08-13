@@ -5,7 +5,7 @@ import { IMAGES } from "@/data/site";
 
 export function Hero() {
   return (
-    <section className="relative min-h-[92vh] overflow-hidden bg-primary-deep">
+    <section className="relative min-h-[92vh] overflow-hidden deep-panel">
       <div className="absolute inset-0">
         {IMAGES.hero.map((src, i) => (
           <div

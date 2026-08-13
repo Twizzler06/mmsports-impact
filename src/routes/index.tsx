@@ -297,7 +297,7 @@ function Home() {
       {/* Donation CTA */}
       <section className="mx-auto max-w-7xl px-4 py-24 sm:px-6 lg:px-8">
         <Reveal>
-          <div className="relative overflow-hidden rounded-[2rem] bg-primary-deep px-8 py-16 text-center sm:px-16">
+          <div className="relative overflow-hidden rounded-[2rem] deep-panel px-8 py-16 text-center sm:px-16">
             <img
               src={IMAGES.equipment}
               alt=""
