@@ -1,10 +1,16 @@
 import { Reveal } from "@/components/site/Reveal";
-import macrotech from "@/assets/macrotech.png.asset.json";
-import phebe from "@/assets/phebe.png.asset.json";
 
 const PARTNERS = [
-  { name: "Macrotech", logo: macrotech.url, href: "https://www.macrotech.com.ng/" },
-  { name: "Phebe Foundation", logo: phebe.url, href: "https://phebefoundation-ng.org/" },
+  {
+    name: "Macrotech",
+    website: "https://www.macrotech.com.ng",
+    logo: "https://www.macrotech.com.ng/src/assets/MacroLogo.png",
+  },
+  {
+    name: "Phebe Foundation",
+    website: "https://phebefoundation-ng.org",
+    logo: "https://phebefoundation-ng.org/wp-content/uploads/2021/09/logo-1638564413.png",
+  },
 ];
 
 export function Partners() {
@@ -13,7 +19,7 @@ export function Partners() {
   return (
     <section className="relative overflow-hidden bg-surface py-24">
       <div
-        className="pointer-events-none absolute -top-32 left-1/2 h-64 w-[70rem] -translate-x-1/2 rounded-full bg-secondary/20 blur-[120px]"
+        className="pointer-events-none absolute -top-32 left-1/2 h-64 w-280 -translate-x-1/2 rounded-full bg-secondary/20 blur-[120px]"
         aria-hidden="true"
       />
       <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
@@ -41,14 +47,14 @@ export function Partners() {
           aria-hidden="true"
         />
 
-        <div className="marquee-track gap-6 py-4 group-hover/marquee:[animation-play-state:paused]">
+        <div className="marquee-track gap-6 py-4 group-hover/marquee:paused">
           {loop.map((p, i) => (
             <a
               key={`${p.name}-${i}`}
-              href={p.href}
+              href={p.website}
               target="_blank"
               rel="noreferrer noopener"
-              className="group/card relative flex h-32 w-64 shrink-0 items-center justify-center overflow-hidden rounded-3xl border border-border/60 bg-card/40 px-8 backdrop-blur-xl transition-all duration-500 hover:-translate-y-1.5 hover:border-secondary/60 hover:bg-card hover:shadow-lift"
+              className="group/card relative flex h-30 w-50 shrink-0 items-center justify-center overflow-hidden rounded-3xl border border-border/60 bg-card/40 px-8 backdrop-blur-xl transition-all duration-500 hover:-translate-y-1.5 hover:border-secondary/60 hover:bg-card hover:shadow-lift"
             >
               <span
                 className="pointer-events-none absolute inset-0 bg-linear-to-br from-secondary/15 to-transparent opacity-0 transition-opacity duration-500 group-hover/card:opacity-100"
@@ -56,7 +62,7 @@ export function Partners() {
               />
               <img
                 src={p.logo}
-                alt={`${p.name} logo`}
+                alt={`${p.name}`}
                 loading="lazy"
                 className="relative max-h-14 w-auto scale-95 opacity-55 blur-[2px] grayscale transition-all duration-500 group-hover/card:scale-100 group-hover/card:opacity-100 group-hover/card:blur-0 group-hover/card:grayscale-0"
               />

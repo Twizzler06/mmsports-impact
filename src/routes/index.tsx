@@ -60,18 +60,16 @@ function Home() {
               Morayo Morenike Sports Foundation
             </h2>
             <p className="mt-6 leading-relaxed text-muted-foreground">
-              In many rural and underserved communities, children face significant
-              barriers to participation in sports—limited infrastructure, lack of
-              trained coaches, and few structured programs. As a result, students in
-              village schools often miss out on the physical, mental, and social
-              benefits that sports can provide.
+              In many rural and underserved communities, children face significant barriers to
+              participation in sports—limited infrastructure, lack of trained coaches, and few
+              structured programs. As a result, students in village schools often miss out on the
+              physical, mental, and social benefits that sports can provide.
             </p>
             <p className="mt-4 leading-relaxed text-muted-foreground">
-              MMSF believe Athletics, as a foundational sport, has the power to
-              deliver a low cost, accessible, and wide-range benefit, making it an
-              ideal entry point for introducing structured physical education and
-              life-skills development in resource-limited settings and the safe
-              environment of the school.
+              MMSF believe Athletics, as a foundational sport, has the power to deliver a low cost,
+              accessible, and wide-range benefit, making it an ideal entry point for introducing
+              structured physical education and life-skills development in resource-limited settings
+              and the safe environment of the school.
             </p>
             <Link
               to="/about"
@@ -124,14 +122,10 @@ function Home() {
         </div>
       </section>
 
-      <Partners />
-
       {/* Focus */}
       <section className="mx-auto max-w-7xl px-4 py-24 sm:px-6 lg:px-8">
         <Reveal className="max-w-2xl">
-          <p className="text-sm font-bold tracking-[0.2em] text-secondary uppercase">
-            Our focus
-          </p>
+          <p className="text-sm font-bold tracking-[0.2em] text-secondary uppercase">Our focus</p>
           <h2 className="mt-4 text-3xl font-extrabold sm:text-5xl">
             Outcomes we measure, term after term
           </h2>
@@ -147,9 +141,7 @@ function Home() {
                     <Icon className="h-6 w-6" />
                   </span>
                   <h3 className="mt-6 text-xl font-bold">{item.title}</h3>
-                  <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-                    {item.body}
-                  </p>
+                  <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{item.body}</p>
                 </article>
               </Reveal>
             );
@@ -164,9 +156,7 @@ function Home() {
             <p className="text-sm font-bold tracking-[0.2em] text-secondary uppercase">
               Our programs
             </p>
-            <h2 className="mt-4 text-3xl font-extrabold sm:text-5xl">
-              What your support builds
-            </h2>
+            <h2 className="mt-4 text-3xl font-extrabold sm:text-5xl">What your support builds</h2>
           </Reveal>
 
           <div className="mt-14 grid gap-8 lg:grid-cols-3">
@@ -183,9 +173,7 @@ function Home() {
                   </div>
                   <div className="p-7">
                     <h3 className="text-xl font-bold">{p.title}</h3>
-                    <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-                      {p.body}
-                    </p>
+                    <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{p.body}</p>
                   </div>
                 </article>
               </Reveal>
@@ -198,17 +186,14 @@ function Home() {
       <section className="mx-auto max-w-7xl px-4 py-24 sm:px-6 lg:px-8">
         <div className="grid gap-14 lg:grid-cols-[0.9fr_1.1fr]">
           <Reveal>
-            <p className="text-sm font-bold tracking-[0.2em] text-secondary uppercase">
-              Our goals
-            </p>
+            <p className="text-sm font-bold tracking-[0.2em] text-secondary uppercase">Our goals</p>
             <h2 className="mt-4 text-3xl font-extrabold sm:text-5xl">
               Five commitments to every student
             </h2>
             <p className="mt-6 leading-relaxed text-muted-foreground">
-              By investing in this initiative, funders support a scalable,
-              community-based model that empowers young people, strengthens rural
-              education systems, and lays the groundwork for productive future
-              academic combined athletic success.
+              By investing in this initiative, funders support a scalable, community-based model
+              that empowers young people, strengthens rural education systems, and lays the
+              groundwork for productive future academic combined athletic success.
             </p>
             <img
               src={IMAGES.team}
@@ -232,9 +217,7 @@ function Home() {
                         <Icon className="h-5 w-5 text-primary" />
                         {g.title}
                       </h3>
-                      <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                        {g.body}
-                      </p>
+                      <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{g.body}</p>
                     </div>
                   </div>
                 </Reveal>
@@ -249,9 +232,7 @@ function Home() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <Reveal className="flex flex-wrap items-end justify-between gap-6">
             <div>
-              <p className="text-sm font-bold tracking-[0.2em] text-secondary uppercase">
-                Latest
-              </p>
+              <p className="text-sm font-bold tracking-[0.2em] text-secondary uppercase">Latest</p>
               <h2 className="mt-4 text-3xl font-extrabold sm:text-5xl">Events & news</h2>
             </div>
             <Link
@@ -294,6 +275,9 @@ function Home() {
         </div>
       </section>
 
+      {/* {Partners} */}
+      <Partners />
+
       {/* Donation CTA */}
       <section className="mx-auto max-w-7xl px-4 py-24 sm:px-6 lg:px-8">
         <Reveal>
@@ -307,13 +291,12 @@ function Home() {
             />
             <div className="relative mx-auto max-w-3xl">
               <h2 className="text-3xl font-extrabold text-primary-foreground sm:text-5xl">
-                Every child deserves a safe place to grow, belong and discover their
-                strength.
+                Every child deserves a safe place to grow, belong and discover their strength.
               </h2>
               <p className="mt-6 leading-relaxed text-primary-foreground/80">
-                Your generosity creates opportunities for young people to train with
-                purpose, feel a sense of belonging, and thrive both on and off the
-                field. Every donation helps shape stronger, healthier futures.
+                Your generosity creates opportunities for young people to train with purpose, feel a
+                sense of belonging, and thrive both on and off the field. Every donation helps shape
+                stronger, healthier futures.
               </p>
               <Link
                 to="/donation"
