@@ -6,7 +6,7 @@ import { CONTACT, NAV } from "@/data/site";
 
 export function Footer() {
   return (
-    <footer className="mt-24 bg-primary-deep text-primary-foreground">
+    <footer className="mt-24 deep-panel text-primary-foreground">
       <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
         <div className="grid gap-12 lg:grid-cols-[1.4fr_1fr_1fr_1.2fr]">
           <div className="min-w-0">
